@@ -1,0 +1,15 @@
+.login-box {
+    max-width: 400px;
+    text-align: center;
+}
+.login-box input {
+    width: 100%;
+    margin: 10px 0;
+    padding: 12px;
+}
+.login-box button {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+}
+.hint { color: #666; font-size: 14px; margin-top: 15px; }
